@@ -211,7 +211,7 @@ python pretest_near_far_interference_only.py
 | `M_I_pilot` | 160 | FFT size for velocity (pilot symbols × 10) |
 | `scale_d/r` | 10 | High-resolution upsampling factor |
 | `patch_size` | 64 | RDM patch size for ML input |
-| `LABEL_SCALE` | 6.0 | Sub-bin label normalization factor |
+
 
 **Range resolution**: `ΔR = c / (N · Δf) ≈ 0.375 m`
 
